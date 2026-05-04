@@ -41,7 +41,7 @@ function App() {
     setZkpResults(results);
   }
 
-  // ✅ NEW FUNCTION
+  
   function handleSubmitRawData() {
     setSubmittedRawData({
       service: selectedService,
@@ -55,23 +55,25 @@ function App() {
       {!enter && (
         <div className="landing-overlay">
           <div className="landing-box">
-            <h1>Arksh:Privacy-Preserving System</h1>
+            <h1>Arksh: Privacy-Preserving System © </h1>
 
             <p>
               A next-generation KYC system built using <b>Zero-Knowledge Proofs (ZKP)</b>,
               enabling users to verify eligibility without revealing sensitive personal data.
             </p>
-
+<p style={{ marginTop: "2rem", fontSize: "14px", color: "gray" }}>
+  © 2026 Arksh. All rights reserved.
+</p>
             <p>
               Designed in alignment with India's <b>DPDP Act</b>, ensuring privacy,
               security, and user control in digital identity verification.
             </p>
 
             <ul>
-              <li>🔒 Eliminates unnecessary data sharing</li>
-              <li>🛡️ Protects against data breaches & identity theft</li>
-              <li>📜 Ensures DPDP compliance</li>
-              <li>👤 Full user control over personal data</li>
+              <li> Eliminates unnecessary data sharing</li>
+              <li>Protects against data breaches & identity theft</li>
+              <li> Ensures DPDP compliance</li>
+              <li> Full user control over personal data</li>
             </ul>
 
             <h3>How It Works</h3>
@@ -99,7 +101,7 @@ function App() {
 
       <div className="app-container">
         <div className="header">
-          <h1>Privacy Preserving ZKP System</h1>
+          <h1>Privacy Preserving ZKP System © </h1>
           <p>Zero-Knowledge Proof based identity verification.</p>
           <p>In compliance with India's DPDP Act-2023</p>
 
@@ -162,7 +164,7 @@ function App() {
                   ))}
                 </div>
 
-                {/* ✅ Submit Raw Data */}
+                {/*  Submit Raw Data */}
                 <button
                   className="secondary-btn"
                   style={{ marginRight: "1rem" }}
