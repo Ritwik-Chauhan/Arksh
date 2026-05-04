@@ -55,15 +55,17 @@ function App() {
       {!enter && (
         <div className="landing-overlay">
           <div className="landing-box">
-            <h1>Arksh: Privacy-Preserving System © </h1>
+            <h1>Arksh: Privacy-Preserving System</h1>
+
+<p style={{ fontSize: "14px", color: "gray", marginTop: "6px" }}>
+  © 2026 Arksh. All rights reserved.
+</p>
 
             <p>
               A next-generation KYC system built using <b>Zero-Knowledge Proofs (ZKP)</b>,
               enabling users to verify eligibility without revealing sensitive personal data.
             </p>
-<p style={{ marginTop: "2rem", fontSize: "14px", color: "gray" }}>
-  © 2026 Arksh. All rights reserved.
-</p>
+
             <p>
               Designed in alignment with India's <b>DPDP Act</b>, ensuring privacy,
               security, and user control in digital identity verification.
@@ -101,10 +103,14 @@ function App() {
 
       <div className="app-container">
         <div className="header">
-          <h1>Privacy Preserving ZKP System © </h1>
-          <p>Zero-Knowledge Proof based identity verification.</p>
-          <p>In compliance with India's DPDP Act-2023</p>
+         <h1>Privacy Preserving ZKP System  ©</h1>
 
+<p style={{ fontSize: "14px", color: "gray", marginTop: "4px" }}>
+  © 2026 Arksh. All rights reserved.
+</p>
+
+<p>Zero-Knowledge Proof based identity verification.</p>
+<p>In compliance with India's DPDP Act-2023</p>
           <button
             className="secondary-btn"
             style={{ marginTop: "2rem" }}
