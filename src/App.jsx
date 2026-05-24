@@ -51,9 +51,10 @@ function App() {
   }
 
   const allProofsSatisfied = zkpResults
-    ? Object.values(zkpResults).every((value) => value === true)
-    : false;
-
+  ? Object.entries(zkpResults)
+      .filter(([proof]) => proof !== "name")
+      .every(([, value]) => value === true)
+  : false;
   return (
     <>
       {!enter && (
