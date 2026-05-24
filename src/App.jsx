@@ -50,6 +50,10 @@ function App() {
     });
   }
 
+  const allProofsSatisfied = zkpResults
+    ? Object.values(zkpResults).every((value) => value === true)
+    : false;
+
   return (
     <>
       {!enter && (
@@ -230,19 +234,19 @@ function App() {
             ) : (
               <>
                 <p><strong>Status:</strong> ✅ Received</p>
-                <p><strong>Verification:</strong> ✅ Valid</p>
+                <p><strong>Verification:</strong> {allProofsSatisfied ? "Valid" : "Failed"}</p>
 
                 <ul className="proof-list">
-                  {Object.entries(zkpResults).map(([proof]) => (
+                  {Object.entries(zkpResults).map(([proof, value]) => (
                     <li key={proof} className="proof-item">
                       <span>{proof}</span>
-                      <span>✅ Satisfied</span>
+                      <span>{value === true ? "Satisfied" : "Not satisfied"}</span>
                     </li>
                   ))}
                 </ul>
 
-                <p style={{ color: "green", fontWeight: "bold" }}>
-                  APPROVED
+                <p style={{ color: allProofsSatisfied ? "green" : "crimson", fontWeight: "bold" }}>
+                  {allProofsSatisfied ? "APPROVED" : "REJECTED"}
                 </p>
               </>
             )}
