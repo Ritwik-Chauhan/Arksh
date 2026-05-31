@@ -5,4 +5,5 @@ export const PROOF_KEY_MAP = {
   identity_verified: "valid_gov_id",
   address_verified: "address_zone",
   pan_verified: "pan_verified",
+  income_verified: "income_verified",
 };
